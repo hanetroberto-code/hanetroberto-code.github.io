@@ -316,6 +316,38 @@ table.tbl tr:last-child td { border-bottom: none; }
 }
 .cta-band .hero-cta { justify-content: center; }
 
+/* ---------- Early helpers call, top of the landing page ---------- */
+.helpers {
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 0 32px var(--accent-glow);
+  padding: 1.5rem;
+  margin: 4.5rem 0 3rem;
+  text-align: left;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  scroll-margin-top: 6rem;
+}
+.helpers h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+  line-height: 1.2;
+  color: var(--text);
+  margin-bottom: 0.6rem;
+}
+.helpers .helpers-label {
+  color: var(--warn);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+.helpers strong { color: var(--text); font-weight: 600; }
+.helpers ol { margin: 1rem 0 0 1.25rem; display: grid; gap: 0.45rem; }
+.helpers a, .callout a[href="index.html#help"] { color: var(--accent-2); text-decoration: underline; }
+
 /* ---------- Feature grid on the landing page ---------- */
 .feature-grid {
   display: grid;
